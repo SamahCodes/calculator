@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2&display=swap');
+
+body {
+  font-family: 'Baloo 2', cursive;
+  background: linear-gradient(135deg, #ffecf3 0%, #d8eefd 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator {
+  background: #fff0f6;
+  border-radius: 32px;
+  box-shadow: 10px 10px 25px #c1b0bc, -10px -10px 25px #fff7fd;
+  width: 320px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.display {
+  position: relative;
+  background: #ffe8f0;
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: inset 6px 6px 10px #c3aabb, inset -6px -6px 10px #fff7fd;
+  color: #d6336c;
+  font-size: 2.75rem;
+  text-align: right;
+  user-select: none;
+  min-height: 70px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.sub-display {
+  position: absolute;
+  top: 10px;
+  right: 24px;
+  font-size: 0.9rem;
+  color: #ffa3c6;
+  font-weight: 600;
+  user-select: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.btn {
+  background: #fcd7e5;
+  border-radius: 20px;
+  box-shadow: 6px 6px 12px #d9a8b7, -6px -6px 12px #fff9ff;
+  color: #a73561;
+  font-weight: 700;
+  font-size: 1.4rem;
+  text-align: center;
+  padding: 18px 0;
+  cursor: pointer;
+  user-select: none;
+  transition: box-shadow 0.3s ease, transform 0.15s ease;
+}
+
+.btn:active {
+  box-shadow: inset 6px 6px 12px #d9a8b7, inset -6px -6px 12px #fff9ff;
+  transform: scale(0.95);
+}
+
+.btn.operator {
+  background: #ff83a2;
+  color: #fff;
+  box-shadow: 6px 6px 12px #cc687e, -6px -6px 12px #ffabc3;
+}
+
+.btn.operator:active {
+  box-shadow: inset 6px 6px 12px #cc687e, inset -6px -6px 12px #ffabc3;
+}
+
+.btn.zero {
+  grid-column: span 2;
+}

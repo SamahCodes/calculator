@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cute Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator" role="application" aria-label="Cute Calculator">
+    <div class="display" aria-live="polite" aria-atomic="true" id="display" tabindex="0" aria-label="Calculator display">
+      <div class="sub-display" id="subDisplay" aria-hidden="true"></div>
+      <div id="mainDisplay">0</div>
+    </div>
+    <div class="buttons" role="group" aria-label="Calculator buttons">
+      <button class="btn" data-action="clear" aria-label="Clear">C</button>
+      <button class="btn" data-action="negate" aria-label="Negate plus or minus">±</button>
+      <button class="btn" data-action="percent" aria-label="Percent">%</button>
+      <button class="btn operator" data-action="divide" aria-label="Divide">÷</button>
+
+      <button class="btn" data-number="7" aria-label="Number seven">7</button>
+      <button class="btn" data-number="8" aria-label="Number eight">8</button>
+      <button class="btn" data-number="9" aria-label="Number nine">9</button>
+      <button class="btn operator" data-action="multiply" aria-label="Multiply">×</button>
+
+      <button class="btn" data-number="4" aria-label="Number four">4</button>
+      <button class="btn" data-number="5" aria-label="Number five">5</button>
+      <button class="btn" data-number="6" aria-label="Number six">6</button>
+      <button class="btn operator" data-action="subtract" aria-label="Subtract">−</button>
+
+      <button class="btn" data-number="1" aria-label="Number one">1</button>
+      <button class="btn" data-number="2" aria-label="Number two">2</button>
+      <button class="btn" data-number="3" aria-label="Number three">3</button>
+      <button class="btn operator" data-action="add" aria-label="Add">+</button>
+
+      <button class="btn zero" data-number="0" aria-label="Number zero">0</button>
+      <button class="btn" data-number="decimal" aria-label="Decimal point">.</button>
+      <button class="btn operator" data-action="equals" aria-label="Equals">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
